@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T22:00",
+  "generatedAt": "2026-12-01T08:00",
   "minScore": 45,
   "maxWeight": 0.15,
   "cash": 51890.0,
@@ -251,6 +251,12 @@
       "cash": 51890.0,
       "holdingsValue": 240094.0,
       "totalValue": 291984.0
+    },
+    {
+      "date": "2026-11-30",
+      "cash": 51890.0,
+      "holdingsValue": 248534.0,
+      "totalValue": 300425.0
     }
   ],
   "holdings": [
@@ -396,7 +402,7 @@
       "value": 15876.0,
       "weight": 0.0528,
       "targetWeight": 0.0,
-      "buyScore": 37
+      "buyScore": 38
     },
     {
       "ticker": "4502.T",
@@ -484,8 +490,8 @@
     }
   ],
   "auto": {
-    "cash": 26178.0,
-    "holdingsValue": 277738.0,
+    "cash": 89287.0,
+    "holdingsValue": 214630.0,
     "totalValue": 303916.0,
     "history": [
       {
@@ -733,9 +739,27 @@
         "cash": 26178.0,
         "holdingsValue": 269779.0,
         "totalValue": 295957.0
+      },
+      {
+        "date": "2026-11-30",
+        "cash": 89287.0,
+        "holdingsValue": 214629.0,
+        "totalValue": 303916.0
       }
     ],
     "holdings": [
+      {
+        "ticker": "5020.T",
+        "name": "ENEOSホールディングス",
+        "sector": "エネルギー",
+        "shares": 21,
+        "price": 1222.0,
+        "changePct": 1.28,
+        "value": 25662.0,
+        "weight": 0.0844,
+        "targetWeight": 0.0859,
+        "buyScore": 63
+      },
       {
         "ticker": "7203.T",
         "name": "トヨタ自動車",
@@ -747,18 +771,6 @@
         "weight": 0.0785,
         "targetWeight": 0.0614,
         "buyScore": 45
-      },
-      {
-        "ticker": "8031.T",
-        "name": "三井物産",
-        "sector": "総合商社",
-        "shares": 5,
-        "price": 4756.0,
-        "changePct": 1.45,
-        "value": 23780.0,
-        "weight": 0.0782,
-        "targetWeight": 0.0,
-        "buyScore": 37
       },
       {
         "ticker": "4568.T",
@@ -773,6 +785,18 @@
         "buyScore": 66
       },
       {
+        "ticker": "8801.T",
+        "name": "三井不動産",
+        "sector": "不動産",
+        "shares": 15,
+        "price": 1516.5,
+        "changePct": -1.4,
+        "value": 22748.0,
+        "weight": 0.0748,
+        "targetWeight": 0.075,
+        "buyScore": 55
+      },
+      {
         "ticker": "9201.T",
         "name": "日本航空",
         "sector": "航空",
@@ -783,18 +807,6 @@
         "weight": 0.0698,
         "targetWeight": 0.0,
         "buyScore": 40
-      },
-      {
-        "ticker": "8058.T",
-        "name": "三菱商事",
-        "sector": "総合商社",
-        "shares": 4,
-        "price": 5292.0,
-        "changePct": 2.66,
-        "value": 21168.0,
-        "weight": 0.0697,
-        "targetWeight": 0.0,
-        "buyScore": 37
       },
       {
         "ticker": "7267.T",
@@ -809,18 +821,6 @@
         "buyScore": 49
       },
       {
-        "ticker": "5020.T",
-        "name": "ENEOSホールディングス",
-        "sector": "エネルギー",
-        "shares": 16,
-        "price": 1222.0,
-        "changePct": 1.28,
-        "value": 19552.0,
-        "weight": 0.0643,
-        "targetWeight": 0.0859,
-        "buyScore": 63
-      },
-      {
         "ticker": "9433.T",
         "name": "KDDI",
         "sector": "通信",
@@ -831,18 +831,6 @@
         "weight": 0.0633,
         "targetWeight": 0.0614,
         "buyScore": 45
-      },
-      {
-        "ticker": "8316.T",
-        "name": "三井住友フィナンシャルグループ",
-        "sector": "銀行",
-        "shares": 6,
-        "price": 3094.0,
-        "changePct": 1.44,
-        "value": 18564.0,
-        "weight": 0.0611,
-        "targetWeight": 0.0,
-        "buyScore": 38
       },
       {
         "ticker": "7974.T",
@@ -857,28 +845,16 @@
         "buyScore": 58
       },
       {
-        "ticker": "8801.T",
-        "name": "三井不動産",
-        "sector": "不動産",
-        "shares": 11,
-        "price": 1516.5,
-        "changePct": -1.4,
-        "value": 16682.0,
-        "weight": 0.0549,
-        "targetWeight": 0.075,
-        "buyScore": 55
-      },
-      {
-        "ticker": "8306.T",
-        "name": "三菱UFJフィナンシャル・グループ",
-        "sector": "銀行",
-        "shares": 5,
-        "price": 3247.0,
-        "changePct": 1.72,
-        "value": 16235.0,
-        "weight": 0.0534,
-        "targetWeight": 0.0,
-        "buyScore": 39
+        "ticker": "6758.T",
+        "name": "ソニーグループ",
+        "sector": "電機・エンタメ",
+        "shares": 4,
+        "price": 4462.0,
+        "changePct": 1.11,
+        "value": 17848.0,
+        "weight": 0.0587,
+        "targetWeight": 0.0655,
+        "buyScore": 48
       },
       {
         "ticker": "9432.T",
@@ -891,18 +867,6 @@
         "weight": 0.0528,
         "targetWeight": 0.0723,
         "buyScore": 53
-      },
-      {
-        "ticker": "6758.T",
-        "name": "ソニーグループ",
-        "sector": "電機・エンタメ",
-        "shares": 3,
-        "price": 4462.0,
-        "changePct": 1.11,
-        "value": 13386.0,
-        "weight": 0.044,
-        "targetWeight": 0.0655,
-        "buyScore": 48
       },
       {
         "ticker": "4502.T",
@@ -1133,6 +1097,10 @@
       {
         "date": "2026-11-25",
         "totalValue": 284900.0
+      },
+      {
+        "date": "2026-11-30",
+        "totalValue": 294706.0
       }
     ]
   }
