@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T08:00",
+  "generatedAt": "2026-12-25T12:34",
   "minScore": 45,
   "maxWeight": 0.15,
   "cash": 51890.0,
-  "holdingsValue": 248156.0,
-  "totalValue": 300046.0,
+  "holdingsValue": 252054.0,
+  "totalValue": 303944.0,
   "history": [
     {
       "date": "2026-09-09",
@@ -329,6 +329,18 @@
       "cash": 51890.0,
       "holdingsValue": 240922.0,
       "totalValue": 292812.0
+    },
+    {
+      "date": "2026-12-22",
+      "cash": 51890.0,
+      "holdingsValue": 248156.0,
+      "totalValue": 300046.0
+    },
+    {
+      "date": "2026-12-24",
+      "cash": 51890.0,
+      "holdingsValue": 199434.0,
+      "totalValue": 251324.0
     }
   ],
   "holdings": [
@@ -337,210 +349,210 @@
       "name": "本田技研工業",
       "sector": "自動車",
       "shares": 12,
-      "price": 1848.0,
-      "changePct": 3.65,
-      "value": 22176.0,
-      "weight": 0.0739,
-      "targetWeight": 0.0755,
-      "buyScore": 46
+      "price": 1856.5,
+      "changePct": -0.96,
+      "value": 22278.0,
+      "weight": 0.0733,
+      "targetWeight": 0.0828,
+      "buyScore": 68
     },
     {
       "ticker": "7203.T",
       "name": "トヨタ自動車",
       "sector": "自動車",
       "shares": 6,
-      "price": 3440.0,
-      "changePct": 3.8,
-      "value": 20640.0,
-      "weight": 0.0688,
-      "targetWeight": 0.0755,
-      "buyScore": 46
+      "price": 3552.0,
+      "changePct": 0.03,
+      "value": 21312.0,
+      "weight": 0.0701,
+      "targetWeight": 0.0731,
+      "buyScore": 60
     },
     {
       "ticker": "3382.T",
       "name": "セブン&アイ・ホールディングス",
       "sector": "小売",
       "shares": 9,
-      "price": 2193.0,
-      "changePct": 0.18,
-      "value": 19737.0,
-      "weight": 0.0658,
-      "targetWeight": 0.0772,
-      "buyScore": 47
+      "price": 2273.5,
+      "changePct": 0.6,
+      "value": 20462.0,
+      "weight": 0.0673,
+      "targetWeight": 0.0646,
+      "buyScore": 53
     },
     {
       "ticker": "9201.T",
       "name": "日本航空",
       "sector": "航空",
       "shares": 5,
-      "price": 3704.0,
-      "changePct": 1.48,
-      "value": 18520.0,
-      "weight": 0.0617,
+      "price": 3712.0,
+      "changePct": 0.24,
+      "value": 18560.0,
+      "weight": 0.0611,
       "targetWeight": 0.0,
-      "buyScore": 34
+      "buyScore": 37
     },
     {
       "ticker": "2914.T",
       "name": "日本たばこ産業",
       "sector": "食品・たばこ",
       "shares": 3,
-      "price": 6001.0,
-      "changePct": 0.86,
-      "value": 18003.0,
-      "weight": 0.06,
-      "targetWeight": 0.0837,
-      "buyScore": 51
+      "price": 6116.0,
+      "changePct": 1.07,
+      "value": 18348.0,
+      "weight": 0.0604,
+      "targetWeight": 0.0572,
+      "buyScore": 47
     },
     {
       "ticker": "4568.T",
       "name": "第一三共",
       "sector": "医薬品",
       "shares": 6,
-      "price": 2931.5,
-      "changePct": -1.46,
-      "value": 17589.0,
-      "weight": 0.0586,
-      "targetWeight": 0.0755,
-      "buyScore": 46
-    },
-    {
-      "ticker": "9433.T",
-      "name": "KDDI",
-      "sector": "通信",
-      "shares": 6,
-      "price": 2898.0,
-      "changePct": 0.69,
-      "value": 17388.0,
-      "weight": 0.058,
-      "targetWeight": 0.0,
-      "buyScore": 43
+      "price": 3037.0,
+      "changePct": -0.82,
+      "value": 18222.0,
+      "weight": 0.06,
+      "targetWeight": 0.0719,
+      "buyScore": 59
     },
     {
       "ticker": "8801.T",
       "name": "三井不動産",
       "sector": "不動産",
       "shares": 11,
-      "price": 1563.5,
-      "changePct": 0.42,
-      "value": 17198.0,
+      "price": 1630.5,
+      "changePct": 0.56,
+      "value": 17936.0,
+      "weight": 0.059,
+      "targetWeight": 0.0646,
+      "buyScore": 53
+    },
+    {
+      "ticker": "9433.T",
+      "name": "KDDI",
+      "sector": "通信",
+      "shares": 6,
+      "price": 2901.0,
+      "changePct": 0.52,
+      "value": 17406.0,
       "weight": 0.0573,
-      "targetWeight": 0.1002,
-      "buyScore": 61
+      "targetWeight": 0.0548,
+      "buyScore": 45
     },
     {
       "ticker": "6758.T",
       "name": "ソニーグループ",
       "sector": "電機・エンタメ",
       "shares": 4,
-      "price": 4200.0,
-      "changePct": 2.84,
-      "value": 16800.0,
-      "weight": 0.056,
-      "targetWeight": 0.0,
-      "buyScore": 41
+      "price": 4288.0,
+      "changePct": 0.61,
+      "value": 17152.0,
+      "weight": 0.0564,
+      "targetWeight": 0.0658,
+      "buyScore": 54
     },
     {
       "ticker": "5020.T",
       "name": "ENEOSホールディングス",
       "sector": "エネルギー",
       "shares": 13,
-      "price": 1205.0,
-      "changePct": 2.6,
-      "value": 15665.0,
-      "weight": 0.0522,
-      "targetWeight": 0.0985,
-      "buyScore": 60
-    },
-    {
-      "ticker": "8058.T",
-      "name": "三菱商事",
-      "sector": "総合商社",
-      "shares": 3,
-      "price": 5097.0,
-      "changePct": 2.74,
-      "value": 15291.0,
-      "weight": 0.051,
-      "targetWeight": 0.0788,
-      "buyScore": 48
+      "price": 1217.5,
+      "changePct": -0.2,
+      "value": 15828.0,
+      "weight": 0.0521,
+      "targetWeight": 0.0706,
+      "buyScore": 58
     },
     {
       "ticker": "8306.T",
       "name": "三菱UFJフィナンシャル・グループ",
       "sector": "銀行",
       "shares": 5,
-      "price": 3046.0,
-      "changePct": 1.62,
-      "value": 15230.0,
-      "weight": 0.0508,
-      "targetWeight": 0.0,
-      "buyScore": 44
+      "price": 3048.0,
+      "changePct": -0.42,
+      "value": 15240.0,
+      "weight": 0.0501,
+      "targetWeight": 0.0755,
+      "buyScore": 62
+    },
+    {
+      "ticker": "8058.T",
+      "name": "三菱商事",
+      "sector": "総合商社",
+      "shares": 3,
+      "price": 5035.0,
+      "changePct": -0.4,
+      "value": 15105.0,
+      "weight": 0.0497,
+      "targetWeight": 0.0621,
+      "buyScore": 51
     },
     {
       "ticker": "8031.T",
       "name": "三井物産",
       "sector": "総合商社",
       "shares": 3,
-      "price": 4771.0,
-      "changePct": 4.35,
-      "value": 14313.0,
-      "weight": 0.0477,
-      "targetWeight": 0.0788,
-      "buyScore": 48
+      "price": 4772.0,
+      "changePct": 0.04,
+      "value": 14316.0,
+      "weight": 0.0471,
+      "targetWeight": 0.0597,
+      "buyScore": 49
     },
     {
       "ticker": "4502.T",
       "name": "武田薬品工業",
       "sector": "医薬品",
       "shares": 2,
-      "price": 6861.0,
-      "changePct": 1.09,
-      "value": 13722.0,
-      "weight": 0.0457,
-      "targetWeight": 0.0821,
-      "buyScore": 50
+      "price": 6988.0,
+      "changePct": -0.43,
+      "value": 13976.0,
+      "weight": 0.046,
+      "targetWeight": 0.0,
+      "buyScore": 43
     },
     {
       "ticker": "8316.T",
       "name": "三井住友フィナンシャルグループ",
       "sector": "銀行",
       "shares": 2,
-      "price": 2941.5,
-      "changePct": 1.47,
-      "value": 5883.0,
-      "weight": 0.0196,
-      "targetWeight": 0.0,
-      "buyScore": 42
+      "price": 2957.0,
+      "changePct": -0.5,
+      "value": 5914.0,
+      "weight": 0.0195,
+      "targetWeight": 0.0731,
+      "buyScore": 60
     },
     {
       "ticker": "7974.T",
       "name": "任天堂",
       "sector": "ゲーム",
       "shares": 0,
-      "price": 9260.0,
-      "changePct": 2.89,
+      "price": 9453.0,
+      "changePct": 1.32,
       "value": 0.0,
       "weight": 0.0,
-      "targetWeight": 0.0854,
-      "buyScore": 52
+      "targetWeight": 0.0609,
+      "buyScore": 50
     },
     {
       "ticker": "9432.T",
       "name": "日本電信電話",
       "sector": "通信",
       "shares": 0,
-      "price": 179.0,
-      "changePct": 1.59,
+      "price": 182.3,
+      "changePct": 0.94,
       "value": 0.0,
       "weight": 0.0,
-      "targetWeight": 0.0887,
-      "buyScore": 54
+      "targetWeight": 0.0633,
+      "buyScore": 52
     }
   ],
   "auto": {
-    "cash": 20421.0,
-    "holdingsValue": 285818.0,
-    "totalValue": 306238.0,
+    "cash": 43447.0,
+    "holdingsValue": 266326.0,
+    "totalValue": 309773.0,
     "history": [
       {
         "date": "2026-09-09",
@@ -865,224 +877,218 @@
         "cash": 20421.0,
         "holdingsValue": 274254.0,
         "totalValue": 294675.0
+      },
+      {
+        "date": "2026-12-22",
+        "cash": 43447.0,
+        "holdingsValue": 262792.0,
+        "totalValue": 306238.0
       }
     ],
     "holdings": [
+      {
+        "ticker": "5020.T",
+        "name": "ENEOSホールディングス",
+        "sector": "エネルギー",
+        "shares": 25,
+        "price": 1217.5,
+        "changePct": -0.2,
+        "value": 30438.0,
+        "weight": 0.0983,
+        "targetWeight": 0.0706,
+        "buyScore": 58
+      },
       {
         "ticker": "8316.T",
         "name": "三井住友フィナンシャルグループ",
         "sector": "銀行",
         "shares": 8,
-        "price": 2941.5,
-        "changePct": 1.47,
-        "value": 23532.0,
-        "weight": 0.0768,
-        "targetWeight": 0.0,
-        "buyScore": 42
+        "price": 2957.0,
+        "changePct": -0.5,
+        "value": 23656.0,
+        "weight": 0.0764,
+        "targetWeight": 0.0731,
+        "buyScore": 60
       },
       {
         "ticker": "7203.T",
         "name": "トヨタ自動車",
         "sector": "自動車",
         "shares": 6,
-        "price": 3440.0,
-        "changePct": 3.8,
-        "value": 20640.0,
-        "weight": 0.0674,
-        "targetWeight": 0.0755,
-        "buyScore": 46
+        "price": 3552.0,
+        "changePct": 0.03,
+        "value": 21312.0,
+        "weight": 0.0688,
+        "targetWeight": 0.0731,
+        "buyScore": 60
       },
       {
         "ticker": "4568.T",
         "name": "第一三共",
         "sector": "医薬品",
         "shares": 7,
-        "price": 2931.5,
-        "changePct": -1.46,
-        "value": 20520.0,
-        "weight": 0.067,
-        "targetWeight": 0.0755,
-        "buyScore": 46
-      },
-      {
-        "ticker": "8058.T",
-        "name": "三菱商事",
-        "sector": "総合商社",
-        "shares": 4,
-        "price": 5097.0,
-        "changePct": 2.74,
-        "value": 20388.0,
-        "weight": 0.0666,
-        "targetWeight": 0.0788,
-        "buyScore": 48
+        "price": 3037.0,
+        "changePct": -0.82,
+        "value": 21259.0,
+        "weight": 0.0686,
+        "targetWeight": 0.0719,
+        "buyScore": 59
       },
       {
         "ticker": "9433.T",
         "name": "KDDI",
         "sector": "通信",
         "shares": 7,
-        "price": 2898.0,
-        "changePct": 0.69,
-        "value": 20286.0,
-        "weight": 0.0662,
-        "targetWeight": 0.0,
-        "buyScore": 43
+        "price": 2901.0,
+        "changePct": 0.52,
+        "value": 20307.0,
+        "weight": 0.0656,
+        "targetWeight": 0.0548,
+        "buyScore": 45
+      },
+      {
+        "ticker": "8058.T",
+        "name": "三菱商事",
+        "sector": "総合商社",
+        "shares": 4,
+        "price": 5035.0,
+        "changePct": -0.4,
+        "value": 20140.0,
+        "weight": 0.065,
+        "targetWeight": 0.0621,
+        "buyScore": 51
       },
       {
         "ticker": "8031.T",
         "name": "三井物産",
         "sector": "総合商社",
         "shares": 4,
-        "price": 4771.0,
-        "changePct": 4.35,
-        "value": 19084.0,
-        "weight": 0.0623,
-        "targetWeight": 0.0788,
-        "buyScore": 48
+        "price": 4772.0,
+        "changePct": 0.04,
+        "value": 19088.0,
+        "weight": 0.0616,
+        "targetWeight": 0.0597,
+        "buyScore": 49
       },
       {
         "ticker": "7974.T",
         "name": "任天堂",
         "sector": "ゲーム",
         "shares": 2,
-        "price": 9260.0,
-        "changePct": 2.89,
-        "value": 18520.0,
-        "weight": 0.0605,
-        "targetWeight": 0.0854,
-        "buyScore": 52
+        "price": 9453.0,
+        "changePct": 1.32,
+        "value": 18906.0,
+        "weight": 0.061,
+        "targetWeight": 0.0609,
+        "buyScore": 50
       },
       {
         "ticker": "7267.T",
         "name": "本田技研工業",
         "sector": "自動車",
         "shares": 10,
-        "price": 1848.0,
-        "changePct": 3.65,
-        "value": 18480.0,
-        "weight": 0.0603,
-        "targetWeight": 0.0755,
-        "buyScore": 46
-      },
-      {
-        "ticker": "8306.T",
-        "name": "三菱UFJフィナンシャル・グループ",
-        "sector": "銀行",
-        "shares": 6,
-        "price": 3046.0,
-        "changePct": 1.62,
-        "value": 18276.0,
-        "weight": 0.0597,
-        "targetWeight": 0.0,
-        "buyScore": 44
-      },
-      {
-        "ticker": "5020.T",
-        "name": "ENEOSホールディングス",
-        "sector": "エネルギー",
-        "shares": 15,
-        "price": 1205.0,
-        "changePct": 2.6,
-        "value": 18075.0,
-        "weight": 0.059,
-        "targetWeight": 0.0985,
-        "buyScore": 60
-      },
-      {
-        "ticker": "6758.T",
-        "name": "ソニーグループ",
-        "sector": "電機・エンタメ",
-        "shares": 4,
-        "price": 4200.0,
-        "changePct": 2.84,
-        "value": 16800.0,
-        "weight": 0.0549,
-        "targetWeight": 0.0,
-        "buyScore": 41
+        "price": 1856.5,
+        "changePct": -0.96,
+        "value": 18565.0,
+        "weight": 0.0599,
+        "targetWeight": 0.0828,
+        "buyScore": 68
       },
       {
         "ticker": "8801.T",
         "name": "三井不動産",
         "sector": "不動産",
         "shares": 10,
-        "price": 1563.5,
-        "changePct": 0.42,
-        "value": 15635.0,
-        "weight": 0.0511,
-        "targetWeight": 0.1002,
-        "buyScore": 61
+        "price": 1630.5,
+        "changePct": 0.56,
+        "value": 16305.0,
+        "weight": 0.0526,
+        "targetWeight": 0.0646,
+        "buyScore": 53
       },
       {
         "ticker": "6861.T",
         "name": "キーエンス",
         "sector": "精密機器",
         "shares": 1,
-        "price": 15605.0,
-        "changePct": 1.46,
-        "value": 15605.0,
-        "weight": 0.051,
+        "price": 15630.0,
+        "changePct": -0.16,
+        "value": 15630.0,
+        "weight": 0.0505,
         "targetWeight": 0.0,
-        "buyScore": 32
+        "buyScore": 33
       },
       {
         "ticker": "9201.T",
         "name": "日本航空",
         "sector": "航空",
         "shares": 4,
-        "price": 3704.0,
-        "changePct": 1.48,
-        "value": 14816.0,
-        "weight": 0.0484,
+        "price": 3712.0,
+        "changePct": 0.24,
+        "value": 14848.0,
+        "weight": 0.0479,
         "targetWeight": 0.0,
-        "buyScore": 34
+        "buyScore": 37
       },
       {
         "ticker": "3382.T",
         "name": "セブン&アイ・ホールディングス",
         "sector": "小売",
         "shares": 6,
-        "price": 2193.0,
-        "changePct": 0.18,
-        "value": 13158.0,
-        "weight": 0.043,
-        "targetWeight": 0.0772,
-        "buyScore": 47
+        "price": 2273.5,
+        "changePct": 0.6,
+        "value": 13641.0,
+        "weight": 0.044,
+        "targetWeight": 0.0646,
+        "buyScore": 53
       },
       {
         "ticker": "2914.T",
         "name": "日本たばこ産業",
         "sector": "食品・たばこ",
         "shares": 2,
-        "price": 6001.0,
-        "changePct": 0.86,
-        "value": 12002.0,
-        "weight": 0.0392,
-        "targetWeight": 0.0837,
-        "buyScore": 51
+        "price": 6116.0,
+        "changePct": 1.07,
+        "value": 12232.0,
+        "weight": 0.0395,
+        "targetWeight": 0.0572,
+        "buyScore": 47
       },
       {
-        "ticker": "4502.T",
-        "name": "武田薬品工業",
-        "sector": "医薬品",
+        "ticker": "6758.T",
+        "name": "ソニーグループ",
+        "sector": "電機・エンタメ",
         "shares": 0,
-        "price": 6861.0,
-        "changePct": 1.09,
+        "price": 4288.0,
+        "changePct": 0.61,
         "value": 0.0,
         "weight": 0.0,
-        "targetWeight": 0.0821,
-        "buyScore": 50
+        "targetWeight": 0.0658,
+        "buyScore": 54
+      },
+      {
+        "ticker": "8306.T",
+        "name": "三菱UFJフィナンシャル・グループ",
+        "sector": "銀行",
+        "shares": 0,
+        "price": 3048.0,
+        "changePct": -0.42,
+        "value": 0.0,
+        "weight": 0.0,
+        "targetWeight": 0.0755,
+        "buyScore": 62
       },
       {
         "ticker": "9432.T",
         "name": "日本電信電話",
         "sector": "通信",
         "shares": 0,
-        "price": 179.0,
-        "changePct": 1.59,
+        "price": 182.3,
+        "changePct": 0.94,
         "value": 0.0,
         "weight": 0.0,
-        "targetWeight": 0.0887,
-        "buyScore": 54
+        "targetWeight": 0.0633,
+        "buyScore": 52
       }
     ]
   },
@@ -1305,6 +1311,14 @@
       {
         "date": "2026-12-17",
         "totalValue": 285169.0
+      },
+      {
+        "date": "2026-12-22",
+        "totalValue": 294723.0
+      },
+      {
+        "date": "2026-12-24",
+        "totalValue": 298046.0
       }
     ]
   }
