@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:55",
+  "generatedAt": "2026-12-31T08:00",
   "criteria": {
     "max_pe": 20.0,
     "min_dividend_yield": 2.0,
@@ -10,15 +10,15 @@
       "ticker": "7203.T",
       "name": "トヨタ自動車",
       "sector": "自動車",
-      "price": 3625.0,
+      "price": 3627.0,
       "prevClose": 3554.0,
-      "changePct": 2.0,
-      "volume": 6833300,
-      "ma25": 3446.6,
+      "changePct": 2.05,
+      "volume": 15560600,
+      "ma25": 3446.7,
       "ma75": 3221.0,
       "trend": "上昇トレンド(短期>長期)",
-      "peRatio": 10.5,
-      "dividendYield": 2.82,
+      "peRatio": 10.3,
+      "dividendYield": 2.81,
       "history": [
         3391.0,
         3378.0,
@@ -49,35 +49,35 @@
         3540.0,
         3551.0,
         3554.0,
-        3625.0
+        3627.0
       ],
       "matched": true,
       "matchReasons": [
-        "PER 10.5 <= 20.0",
-        "配当利回り 2.82% >= 2.0%",
+        "PER 10.3 <= 20.0",
+        "配当利回り 2.81% >= 2.0%",
         "トレンド一致: 上昇トレンド(短期>長期)"
       ],
-      "rsi14": 65.2,
-      "macdHist": 13.49,
-      "bbPct": 0.914,
+      "rsi14": 65.3,
+      "macdHist": 13.62,
+      "bbPct": 0.918,
       "buyScore": 57,
       "scoreReasons": [
         "中長期トレンド上昇（MA25>MA75）",
         "MACDが上向き（シグナル線を上抜け中）",
         "ボリンジャーバンド上限付近に注意",
-        "PER 10.5倍（割安水準）"
+        "PER 10.3倍（割安水準）"
       ]
     },
     {
       "ticker": "7267.T",
       "name": "本田技研工業",
       "sector": "自動車",
-      "price": 1936.0,
+      "price": 1928.0,
       "prevClose": 1891.5,
-      "changePct": 2.35,
-      "volume": 4445600,
-      "ma25": 1844.6,
-      "ma75": 1779.8,
+      "changePct": 1.93,
+      "volume": 12130200,
+      "ma25": 1844.3,
+      "ma75": 1779.7,
       "trend": "上昇トレンド(短期>長期)",
       "peRatio": null,
       "dividendYield": 3.7,
@@ -111,17 +111,17 @@
         1870.0,
         1885.0,
         1891.5,
-        1936.0
+        1928.0
       ],
       "matched": false,
       "matchReasons": [
         "配当利回り 3.70% >= 2.0%",
         "トレンド一致: 上昇トレンド(短期>長期)"
       ],
-      "rsi14": 61.9,
-      "macdHist": 6.56,
-      "bbPct": 0.932,
-      "buyScore": 59,
+      "rsi14": 61.1,
+      "macdHist": 6.05,
+      "bbPct": 0.897,
+      "buyScore": 60,
       "scoreReasons": [
         "中長期トレンド上昇（MA25>MA75）",
         "MACDが上向き（シグナル線を上抜け中）",
@@ -133,15 +133,15 @@
       "ticker": "6758.T",
       "name": "ソニーグループ",
       "sector": "電機・エンタメ",
-      "price": 4335.0,
+      "price": 4284.0,
       "prevClose": 4261.0,
-      "changePct": 1.74,
-      "volume": 3437200,
-      "ma25": 4237.6,
-      "ma75": 4051.3,
+      "changePct": 0.54,
+      "volume": 11089600,
+      "ma25": 4235.6,
+      "ma75": 4050.7,
       "trend": "上昇トレンド(短期>長期)",
-      "peRatio": 20.4,
-      "dividendYield": 0.83,
+      "peRatio": 20.2,
+      "dividendYield": 0.82,
       "history": [
         4241.0,
         4365.0,
@@ -172,35 +172,34 @@
         4261.0,
         4233.0,
         4261.0,
-        4335.0
+        4284.0
       ],
       "matched": false,
       "matchReasons": [
         "トレンド一致: 上昇トレンド(短期>長期)"
       ],
-      "rsi14": 59.3,
-      "macdHist": 13.04,
-      "bbPct": 0.884,
-      "buyScore": 49,
+      "rsi14": 56.0,
+      "macdHist": 9.79,
+      "bbPct": 0.757,
+      "buyScore": 53,
       "scoreReasons": [
         "中長期トレンド上昇（MA25>MA75）",
-        "MACDが上向き（シグナル線を上抜け中）",
-        "ボリンジャーバンド上限付近に注意"
+        "MACDが上向き（シグナル線を上抜け中）"
       ]
     },
     {
       "ticker": "6861.T",
       "name": "キーエンス",
       "sector": "精密機器",
-      "price": 15610.0,
+      "price": 15575.0,
       "prevClose": 15615.0,
-      "changePct": -0.03,
-      "volume": 572000,
-      "ma25": 15248.0,
-      "ma75": 15364.2,
+      "changePct": -0.26,
+      "volume": 1876600,
+      "ma25": 15246.6,
+      "ma75": 15363.7,
       "trend": "下降トレンド(短期<長期)",
-      "peRatio": 34.7,
-      "dividendYield": 0.84,
+      "peRatio": 34.8,
+      "dividendYield": 0.83,
       "history": [
         14722.0,
         14690.0,
@@ -231,14 +230,14 @@
         15480.0,
         15565.0,
         15615.0,
-        15610.0
+        15575.0
       ],
       "matched": false,
       "matchReasons": [],
-      "rsi14": 55.5,
-      "macdHist": 53.7,
-      "bbPct": 0.7,
-      "buyScore": 34,
+      "rsi14": 54.9,
+      "macdHist": 51.46,
+      "bbPct": 0.678,
+      "buyScore": 35,
       "scoreReasons": [
         "MACDが上向き（シグナル線を上抜け中）"
       ]
@@ -247,15 +246,15 @@
       "ticker": "9432.T",
       "name": "日本電信電話",
       "sector": "通信",
-      "price": 187.6,
+      "price": 187.5,
       "prevClose": 182.4,
-      "changePct": 2.85,
-      "volume": 90242900,
+      "changePct": 2.8,
+      "volume": 170063600,
       "ma25": 175.5,
       "ma75": 172.7,
       "trend": "上昇トレンド(短期>長期)",
-      "peRatio": 16.4,
-      "dividendYield": 2.95,
+      "peRatio": 15.9,
+      "dividendYield": 2.96,
       "history": [
         170.2,
         168.9,
@@ -286,17 +285,17 @@
         182.5,
         183.0,
         182.4,
-        187.6
+        187.5
       ],
       "matched": true,
       "matchReasons": [
-        "PER 16.4 <= 20.0",
-        "配当利回り 2.95% >= 2.0%",
+        "PER 15.9 <= 20.0",
+        "配当利回り 2.96% >= 2.0%",
         "トレンド一致: 上昇トレンド(短期>長期)"
       ],
-      "rsi14": 76.1,
+      "rsi14": 76.0,
       "macdHist": 0.92,
-      "bbPct": 1.089,
+      "bbPct": 1.085,
       "buyScore": 51,
       "scoreReasons": [
         "中長期トレンド上昇（MA25>MA75）",
@@ -309,11 +308,11 @@
       "ticker": "9433.T",
       "name": "KDDI",
       "sector": "通信",
-      "price": 2941.0,
+      "price": 2940.0,
       "prevClose": 2888.5,
-      "changePct": 1.82,
-      "volume": 1556500,
-      "ma25": 2845.0,
+      "changePct": 1.78,
+      "volume": 4644600,
+      "ma25": 2844.9,
       "ma75": 2884.4,
       "trend": "下降トレンド(短期<長期)",
       "peRatio": 15.6,
@@ -348,17 +347,17 @@
         2895.0,
         2903.5,
         2888.5,
-        2941.0
+        2940.0
       ],
       "matched": false,
       "matchReasons": [
         "PER 15.6 <= 20.0",
         "配当利回り 2.91% >= 2.0%"
       ],
-      "rsi14": 60.9,
-      "macdHist": 8.89,
-      "bbPct": 1.039,
-      "buyScore": 40,
+      "rsi14": 60.8,
+      "macdHist": 8.82,
+      "bbPct": 1.034,
+      "buyScore": 41,
       "scoreReasons": [
         "MACDが上向き（シグナル線を上抜け中）",
         "ボリンジャーバンド上限付近に注意"
@@ -368,14 +367,14 @@
       "ticker": "9984.T",
       "name": "ソフトバンクグループ",
       "sector": "投資持株",
-      "price": 4375.0,
+      "price": 4387.0,
       "prevClose": 4377.0,
-      "changePct": -0.05,
-      "volume": 44290600,
-      "ma25": 3724.4,
-      "ma75": 4561.2,
+      "changePct": 0.23,
+      "volume": 64898400,
+      "ma25": 3724.9,
+      "ma75": 4561.3,
       "trend": "下降トレンド(短期<長期)",
-      "peRatio": 19.2,
+      "peRatio": 19.4,
       "dividendYield": 0.25,
       "history": [
         3383.0,
@@ -407,16 +406,16 @@
         4439.0,
         4335.0,
         4377.0,
-        4375.0
+        4387.0
       ],
       "matched": false,
       "matchReasons": [
-        "PER 19.2 <= 20.0"
+        "PER 19.4 <= 20.0"
       ],
-      "rsi14": 61.0,
-      "macdHist": 79.29,
-      "bbPct": 0.73,
-      "buyScore": 35,
+      "rsi14": 61.3,
+      "macdHist": 80.06,
+      "bbPct": 0.735,
+      "buyScore": 34,
       "scoreReasons": [
         "MACDが上向き（シグナル線を上抜け中）"
       ]
@@ -425,10 +424,10 @@
       "ticker": "8306.T",
       "name": "三菱UFJフィナンシャル・グループ",
       "sector": "銀行",
-      "price": 3101.0,
+      "price": 3100.0,
       "prevClose": 3100.0,
-      "changePct": 0.03,
-      "volume": 10801500,
+      "changePct": 0.0,
+      "volume": 22460100,
       "ma25": 3121.5,
       "ma75": 3346.9,
       "trend": "下降トレンド(短期<長期)",
@@ -464,16 +463,16 @@
         3040.0,
         3070.0,
         3100.0,
-        3101.0
+        3100.0
       ],
       "matched": false,
       "matchReasons": [
         "PER 12.7 <= 20.0",
         "配当利回り 3.35% >= 2.0%"
       ],
-      "rsi14": 47.5,
-      "macdHist": 16.78,
-      "bbPct": 0.512,
+      "rsi14": 47.4,
+      "macdHist": 16.71,
+      "bbPct": 0.51,
       "buyScore": 57,
       "scoreReasons": [
         "MACDが上向き（シグナル線を上抜け中）",
@@ -485,14 +484,14 @@
       "ticker": "8316.T",
       "name": "三井住友フィナンシャルグループ",
       "sector": "銀行",
-      "price": 3009.0,
+      "price": 2999.0,
       "prevClose": 2998.5,
-      "changePct": 0.35,
-      "volume": 6644900,
-      "ma25": 3003.7,
-      "ma75": 3171.4,
+      "changePct": 0.02,
+      "volume": 14640900,
+      "ma25": 3003.3,
+      "ma75": 3171.2,
       "trend": "下降トレンド(短期<長期)",
-      "peRatio": 13.9,
+      "peRatio": 13.8,
       "dividendYield": 3.34,
       "history": [
         3101.0,
@@ -524,20 +523,20 @@
         2945.0,
         2977.0,
         2998.5,
-        3009.0
+        2999.0
       ],
       "matched": false,
       "matchReasons": [
-        "PER 13.9 <= 20.0",
+        "PER 13.8 <= 20.0",
         "配当利回り 3.34% >= 2.0%"
       ],
-      "rsi14": 50.1,
-      "macdHist": 15.59,
-      "bbPct": 0.569,
+      "rsi14": 49.2,
+      "macdHist": 14.96,
+      "bbPct": 0.544,
       "buyScore": 55,
       "scoreReasons": [
         "MACDが上向き（シグナル線を上抜け中）",
-        "PER 13.9倍（割安水準）",
+        "PER 13.8倍（割安水準）",
         "配当利回り 3.34%"
       ]
     },
@@ -545,15 +544,15 @@
       "ticker": "9983.T",
       "name": "ファーストリテイリング",
       "sector": "小売",
-      "price": 76310.0,
+      "price": 76500.0,
       "prevClose": 76110.0,
-      "changePct": 0.26,
-      "volume": 301100,
-      "ma25": 78770.0,
-      "ma75": 76215.6,
+      "changePct": 0.51,
+      "volume": 771300,
+      "ma25": 78777.6,
+      "ma75": 76218.1,
       "trend": "上昇トレンド(短期>長期)",
-      "peRatio": 42.8,
-      "dividendYield": 1.19,
+      "peRatio": 43.1,
+      "dividendYield": 1.18,
       "history": [
         83040.0,
         83370.0,
@@ -584,16 +583,16 @@
         76420.0,
         75420.0,
         76110.0,
-        76310.0
+        76500.0
       ],
       "matched": false,
       "matchReasons": [
         "トレンド一致: 上昇トレンド(短期>長期)"
       ],
-      "rsi14": 44.2,
-      "macdHist": -134.32,
-      "bbPct": 0.351,
-      "buyScore": 41,
+      "rsi14": 44.9,
+      "macdHist": -122.19,
+      "bbPct": 0.382,
+      "buyScore": 40,
       "scoreReasons": [
         "中長期トレンド上昇（MA25>MA75）"
       ]
@@ -602,15 +601,15 @@
       "ticker": "3382.T",
       "name": "セブン&アイ・ホールディングス",
       "sector": "小売",
-      "price": 2315.5,
+      "price": 2314.5,
       "prevClose": 2282.5,
-      "changePct": 1.45,
-      "volume": 1646500,
-      "ma25": 2220.0,
+      "changePct": 1.4,
+      "volume": 4704200,
+      "ma25": 2219.9,
       "ma75": 2128.2,
       "trend": "上昇トレンド(短期>長期)",
-      "peRatio": 18.4,
-      "dividendYield": 2.64,
+      "peRatio": 18.2,
+      "dividendYield": 2.63,
       "history": [
         2195.0,
         2190.0,
@@ -641,18 +640,18 @@
         2265.0,
         2274.5,
         2282.5,
-        2315.5
+        2314.5
       ],
       "matched": true,
       "matchReasons": [
-        "PER 18.4 <= 20.0",
-        "配当利回り 2.64% >= 2.0%",
+        "PER 18.2 <= 20.0",
+        "配当利回り 2.63% >= 2.0%",
         "トレンド一致: 上昇トレンド(短期>長期)"
       ],
-      "rsi14": 68.5,
-      "macdHist": 8.4,
-      "bbPct": 1.079,
-      "buyScore": 49,
+      "rsi14": 68.4,
+      "macdHist": 8.33,
+      "bbPct": 1.075,
+      "buyScore": 50,
       "scoreReasons": [
         "中長期トレンド上昇（MA25>MA75）",
         "MACDが上向き（シグナル線を上抜け中）",
@@ -663,15 +662,15 @@
       "ticker": "4502.T",
       "name": "武田薬品工業",
       "sector": "医薬品",
-      "price": 7111.0,
+      "price": 7078.0,
       "prevClose": 6996.0,
-      "changePct": 1.64,
-      "volume": 1166400,
-      "ma25": 7109.3,
-      "ma75": 6533.1,
+      "changePct": 1.17,
+      "volume": 3547000,
+      "ma25": 7108.0,
+      "ma75": 6532.7,
       "trend": "上昇トレンド(短期>長期)",
-      "peRatio": 319.2,
-      "dividendYield": 2.91,
+      "peRatio": 313.5,
+      "dividendYield": 2.92,
       "history": [
         6869.0,
         6950.0,
@@ -702,17 +701,17 @@
         6962.0,
         7011.0,
         6996.0,
-        7111.0
+        7078.0
       ],
       "matched": false,
       "matchReasons": [
-        "配当利回り 2.91% >= 2.0%",
+        "配当利回り 2.92% >= 2.0%",
         "トレンド一致: 上昇トレンド(短期>長期)"
       ],
-      "rsi14": 55.3,
-      "macdHist": -16.35,
-      "bbPct": 0.535,
-      "buyScore": 38,
+      "rsi14": 54.0,
+      "macdHist": -18.46,
+      "bbPct": 0.495,
+      "buyScore": 39,
       "scoreReasons": [
         "中長期トレンド上昇（MA25>MA75）"
       ]
@@ -721,14 +720,14 @@
       "ticker": "4568.T",
       "name": "第一三共",
       "sector": "医薬品",
-      "price": 3070.0,
+      "price": 3067.0,
       "prevClose": 3015.0,
-      "changePct": 1.82,
-      "volume": 1691200,
-      "ma25": 2955.7,
+      "changePct": 1.72,
+      "volume": 4023200,
+      "ma25": 2955.6,
       "ma75": 2832.5,
       "trend": "上昇トレンド(短期>長期)",
-      "peRatio": 20.1,
+      "peRatio": 20.0,
       "dividendYield": 3.32,
       "history": [
         2777.5,
@@ -760,17 +759,17 @@
         3025.0,
         3053.0,
         3015.0,
-        3070.0
+        3067.0
       ],
       "matched": false,
       "matchReasons": [
         "配当利回り 3.32% >= 2.0%",
         "トレンド一致: 上昇トレンド(短期>長期)"
       ],
-      "rsi14": 59.7,
-      "macdHist": 5.89,
-      "bbPct": 0.845,
-      "buyScore": 57,
+      "rsi14": 59.5,
+      "macdHist": 5.7,
+      "bbPct": 0.836,
+      "buyScore": 58,
       "scoreReasons": [
         "中長期トレンド上昇（MA25>MA75）",
         "MACDが上向き（シグナル線を上抜け中）",
@@ -782,11 +781,11 @@
       "ticker": "5020.T",
       "name": "ENEOSホールディングス",
       "sector": "エネルギー",
-      "price": 1261.5,
+      "price": 1264.0,
       "prevClose": 1247.5,
-      "changePct": 1.12,
-      "volume": 2121100,
-      "ma25": 1209.4,
+      "changePct": 1.32,
+      "volume": 8490900,
+      "ma25": 1209.5,
       "ma75": 1303.5,
       "trend": "下降トレンド(短期<長期)",
       "peRatio": 4.8,
@@ -821,17 +820,17 @@
         1221.0,
         1221.0,
         1247.5,
-        1261.5
+        1264.0
       ],
       "matched": false,
       "matchReasons": [
         "PER 4.8 <= 20.0",
         "配当利回り 3.05% >= 2.0%"
       ],
-      "rsi14": 59.2,
-      "macdHist": 12.38,
-      "bbPct": 0.826,
-      "buyScore": 50,
+      "rsi14": 59.7,
+      "macdHist": 12.54,
+      "bbPct": 0.839,
+      "buyScore": 49,
       "scoreReasons": [
         "MACDが上向き（シグナル線を上抜け中）",
         "ボリンジャーバンド上限付近に注意",
@@ -843,15 +842,15 @@
       "ticker": "4063.T",
       "name": "信越化学工業",
       "sector": "化学",
-      "price": 5589.0,
+      "price": 5590.0,
       "prevClose": 5592.0,
-      "changePct": -0.05,
-      "volume": 1085200,
+      "changePct": -0.04,
+      "volume": 2818400,
       "ma25": 5665.7,
       "ma75": 5766.3,
       "trend": "下降トレンド(短期<長期)",
-      "peRatio": 20.3,
-      "dividendYield": 2.11,
+      "peRatio": 20.6,
+      "dividendYield": 2.07,
       "history": [
         5535.0,
         5529.0,
@@ -882,15 +881,15 @@
         5483.0,
         5508.0,
         5592.0,
-        5589.0
+        5590.0
       ],
       "matched": false,
       "matchReasons": [
-        "配当利回り 2.11% >= 2.0%"
+        "配当利回り 2.07% >= 2.0%"
       ],
-      "rsi14": 48.6,
-      "macdHist": 5.02,
-      "bbPct": 0.462,
+      "rsi14": 48.7,
+      "macdHist": 5.08,
+      "bbPct": 0.463,
       "buyScore": 50,
       "scoreReasons": [
         "MACDが上向き（シグナル線を上抜け中）"
@@ -900,14 +899,14 @@
       "ticker": "8058.T",
       "name": "三菱商事",
       "sector": "総合商社",
-      "price": 5279.0,
+      "price": 5283.0,
       "prevClose": 5192.0,
-      "changePct": 1.68,
-      "volume": 1849800,
-      "ma25": 5170.6,
-      "ma75": 4986.0,
+      "changePct": 1.75,
+      "volume": 4896100,
+      "ma25": 5170.8,
+      "ma75": 4986.1,
       "trend": "上昇トレンド(短期>長期)",
-      "peRatio": 18.2,
+      "peRatio": 18.4,
       "dividendYield": 2.43,
       "history": [
         5100.0,
@@ -939,17 +938,17 @@
         5050.0,
         5120.0,
         5192.0,
-        5279.0
+        5283.0
       ],
       "matched": true,
       "matchReasons": [
-        "PER 18.2 <= 20.0",
+        "PER 18.4 <= 20.0",
         "配当利回り 2.43% >= 2.0%",
         "トレンド一致: 上昇トレンド(短期>長期)"
       ],
-      "rsi14": 58.6,
-      "macdHist": 8.92,
-      "bbPct": 0.718,
+      "rsi14": 58.8,
+      "macdHist": 9.18,
+      "bbPct": 0.724,
       "buyScore": 58,
       "scoreReasons": [
         "中長期トレンド上昇（MA25>MA75）",
@@ -960,15 +959,15 @@
       "ticker": "8031.T",
       "name": "三井物産",
       "sector": "総合商社",
-      "price": 4968.0,
+      "price": 4966.0,
       "prevClose": 4875.0,
-      "changePct": 1.91,
-      "volume": 1554000,
-      "ma25": 4702.1,
-      "ma75": 4858.4,
+      "changePct": 1.87,
+      "volume": 4499200,
+      "ma25": 4702.0,
+      "ma75": 4858.3,
       "trend": "下降トレンド(短期<長期)",
-      "peRatio": 14.2,
-      "dividendYield": 2.7,
+      "peRatio": 14.1,
+      "dividendYield": 2.67,
       "history": [
         4790.0,
         4625.0,
@@ -999,36 +998,36 @@
         4763.0,
         4811.0,
         4875.0,
-        4968.0
+        4966.0
       ],
       "matched": false,
       "matchReasons": [
-        "PER 14.2 <= 20.0",
-        "配当利回り 2.70% >= 2.0%"
+        "PER 14.1 <= 20.0",
+        "配当利回り 2.67% >= 2.0%"
       ],
-      "rsi14": 61.9,
-      "macdHist": 43.69,
-      "bbPct": 0.985,
+      "rsi14": 61.8,
+      "macdHist": 43.56,
+      "bbPct": 0.983,
       "buyScore": 40,
       "scoreReasons": [
         "MACDが上向き（シグナル線を上抜け中）",
         "ボリンジャーバンド上限付近に注意",
-        "PER 14.2倍（割安水準）"
+        "PER 14.1倍（割安水準）"
       ]
     },
     {
       "ticker": "7974.T",
       "name": "任天堂",
       "sector": "ゲーム",
-      "price": 9751.0,
+      "price": 9707.0,
       "prevClose": 9548.0,
-      "changePct": 2.13,
-      "volume": 5346700,
-      "ma25": 8929.0,
-      "ma75": 8539.7,
+      "changePct": 1.67,
+      "volume": 8650800,
+      "ma25": 8927.3,
+      "ma75": 8539.1,
       "trend": "上昇トレンド(短期>長期)",
-      "peRatio": 25.0,
-      "dividendYield": 2.69,
+      "peRatio": 24.8,
+      "dividendYield": 2.65,
       "history": [
         9002.0,
         9306.0,
@@ -1059,16 +1058,16 @@
         9452.0,
         9406.0,
         9548.0,
-        9751.0
+        9707.0
       ],
       "matched": false,
       "matchReasons": [
-        "配当利回り 2.69% >= 2.0%",
+        "配当利回り 2.65% >= 2.0%",
         "トレンド一致: 上昇トレンド(短期>長期)"
       ],
-      "rsi14": 67.2,
-      "macdHist": 89.02,
-      "bbPct": 0.962,
+      "rsi14": 66.6,
+      "macdHist": 86.22,
+      "bbPct": 0.943,
       "buyScore": 48,
       "scoreReasons": [
         "中長期トレンド上昇（MA25>MA75）",
@@ -1080,15 +1079,15 @@
       "ticker": "2914.T",
       "name": "日本たばこ産業",
       "sector": "食品・たばこ",
-      "price": 6160.0,
+      "price": 6169.0,
       "prevClose": 6109.0,
-      "changePct": 0.83,
-      "volume": 1759400,
-      "ma25": 5965.8,
-      "ma75": 6452.7,
+      "changePct": 0.98,
+      "volume": 5405700,
+      "ma25": 5966.2,
+      "ma75": 6452.8,
       "trend": "下降トレンド(短期<長期)",
-      "peRatio": 18.1,
-      "dividendYield": 2.22,
+      "peRatio": 17.9,
+      "dividendYield": 2.23,
       "history": [
         5919.6,
         5792.0,
@@ -1119,16 +1118,16 @@
         6074.9,
         6062.0,
         6109.0,
-        6160.0
+        6169.0
       ],
       "matched": false,
       "matchReasons": [
-        "PER 18.1 <= 20.0",
-        "配当利回り 2.22% >= 2.0%"
+        "PER 17.9 <= 20.0",
+        "配当利回り 2.23% >= 2.0%"
       ],
-      "rsi14": 55.3,
-      "macdHist": 42.76,
-      "bbPct": 0.919,
+      "rsi14": 55.6,
+      "macdHist": 43.33,
+      "bbPct": 0.938,
       "buyScore": 41,
       "scoreReasons": [
         "MACDが上向き（シグナル線を上抜け中）",
@@ -1139,14 +1138,14 @@
       "ticker": "9201.T",
       "name": "日本航空",
       "sector": "航空",
-      "price": 3766.0,
+      "price": 3757.0,
       "prevClose": 3720.0,
-      "changePct": 1.24,
-      "volume": 630600,
-      "ma25": 3616.2,
-      "ma75": 3294.6,
+      "changePct": 0.99,
+      "volume": 1529800,
+      "ma25": 3615.8,
+      "ma75": 3294.5,
       "trend": "上昇トレンド(短期>長期)",
-      "peRatio": 15.9,
+      "peRatio": 16.0,
       "dividendYield": 2.58,
       "history": [
         3467.0,
@@ -1178,18 +1177,18 @@
         3707.0,
         3698.0,
         3720.0,
-        3766.0
+        3757.0
       ],
       "matched": true,
       "matchReasons": [
-        "PER 15.9 <= 20.0",
+        "PER 16.0 <= 20.0",
         "配当利回り 2.58% >= 2.0%",
         "トレンド一致: 上昇トレンド(短期>長期)"
       ],
-      "rsi14": 65.0,
-      "macdHist": -3.35,
-      "bbPct": 0.858,
-      "buyScore": 34,
+      "rsi14": 64.4,
+      "macdHist": -3.93,
+      "bbPct": 0.836,
+      "buyScore": 35,
       "scoreReasons": [
         "中長期トレンド上昇（MA25>MA75）",
         "ボリンジャーバンド上限付近に注意"
@@ -1199,15 +1198,15 @@
       "ticker": "8801.T",
       "name": "三井不動産",
       "sector": "不動産",
-      "price": 1662.0,
+      "price": 1659.5,
       "prevClose": 1650.0,
-      "changePct": 0.73,
-      "volume": 1592800,
-      "ma25": 1564.0,
-      "ma75": 1536.6,
+      "changePct": 0.58,
+      "volume": 5817300,
+      "ma25": 1563.9,
+      "ma75": 1536.5,
       "trend": "上昇トレンド(短期>長期)",
-      "peRatio": 16.8,
-      "dividendYield": 2.27,
+      "peRatio": 16.9,
+      "dividendYield": 2.24,
       "history": [
         1572.5,
         1586.5,
@@ -1238,18 +1237,18 @@
         1628.0,
         1628.0,
         1650.0,
-        1662.0
+        1659.5
       ],
       "matched": true,
       "matchReasons": [
-        "PER 16.8 <= 20.0",
-        "配当利回り 2.27% >= 2.0%",
+        "PER 16.9 <= 20.0",
+        "配当利回り 2.24% >= 2.0%",
         "トレンド一致: 上昇トレンド(短期>長期)"
       ],
-      "rsi14": 67.8,
-      "macdHist": 11.1,
-      "bbPct": 0.943,
-      "buyScore": 50,
+      "rsi14": 67.5,
+      "macdHist": 10.94,
+      "bbPct": 0.934,
+      "buyScore": 51,
       "scoreReasons": [
         "中長期トレンド上昇（MA25>MA75）",
         "MACDが上向き（シグナル線を上抜け中）",
