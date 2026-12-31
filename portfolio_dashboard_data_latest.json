@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:01",
+  "generatedAt": "2027-01-01T08:01",
   "minScore": 45,
   "maxWeight": 0.15,
   "cash": 51890.0,
@@ -365,6 +365,12 @@
       "cash": 51890.0,
       "holdingsValue": 257666.0,
       "totalValue": 309556.0
+    },
+    {
+      "date": "2026-12-31",
+      "cash": 51890.0,
+      "holdingsValue": 257286.0,
+      "totalValue": 309176.0
     }
   ],
   "holdings": [
@@ -377,8 +383,8 @@
       "changePct": 1.93,
       "value": 23136.0,
       "weight": 0.0748,
-      "targetWeight": 0.0861,
-      "buyScore": 60
+      "targetWeight": 0.0853,
+      "buyScore": 59
     },
     {
       "ticker": "7203.T",
@@ -389,7 +395,7 @@
       "changePct": 2.05,
       "value": 21762.0,
       "weight": 0.0704,
-      "targetWeight": 0.0818,
+      "targetWeight": 0.0824,
       "buyScore": 57
     },
     {
@@ -401,8 +407,8 @@
       "changePct": 1.4,
       "value": 20830.0,
       "weight": 0.0674,
-      "targetWeight": 0.0717,
-      "buyScore": 50
+      "targetWeight": 0.0708,
+      "buyScore": 49
     },
     {
       "ticker": "9201.T",
@@ -437,8 +443,8 @@
       "changePct": 1.72,
       "value": 18402.0,
       "weight": 0.0595,
-      "targetWeight": 0.0832,
-      "buyScore": 58
+      "targetWeight": 0.0824,
+      "buyScore": 57
     },
     {
       "ticker": "8801.T",
@@ -449,8 +455,8 @@
       "changePct": 0.58,
       "value": 18254.0,
       "weight": 0.059,
-      "targetWeight": 0.0732,
-      "buyScore": 51
+      "targetWeight": 0.0723,
+      "buyScore": 50
     },
     {
       "ticker": "9433.T",
@@ -462,7 +468,7 @@
       "value": 17640.0,
       "weight": 0.0571,
       "targetWeight": 0.0,
-      "buyScore": 41
+      "buyScore": 40
     },
     {
       "ticker": "6758.T",
@@ -473,7 +479,7 @@
       "changePct": 0.54,
       "value": 17136.0,
       "weight": 0.0554,
-      "targetWeight": 0.076,
+      "targetWeight": 0.0766,
       "buyScore": 53
     },
     {
@@ -485,7 +491,7 @@
       "changePct": 1.32,
       "value": 16432.0,
       "weight": 0.0531,
-      "targetWeight": 0.0703,
+      "targetWeight": 0.0708,
       "buyScore": 49
     },
     {
@@ -497,7 +503,7 @@
       "changePct": 1.75,
       "value": 15849.0,
       "weight": 0.0513,
-      "targetWeight": 0.0832,
+      "targetWeight": 0.0838,
       "buyScore": 58
     },
     {
@@ -509,7 +515,7 @@
       "changePct": 0.0,
       "value": 15500.0,
       "weight": 0.0501,
-      "targetWeight": 0.0818,
+      "targetWeight": 0.0824,
       "buyScore": 57
     },
     {
@@ -545,7 +551,7 @@
       "changePct": 0.02,
       "value": 5998.0,
       "weight": 0.0194,
-      "targetWeight": 0.0789,
+      "targetWeight": 0.0795,
       "buyScore": 55
     },
     {
@@ -557,7 +563,7 @@
       "changePct": -0.04,
       "value": 0.0,
       "weight": 0.0,
-      "targetWeight": 0.0717,
+      "targetWeight": 0.0723,
       "buyScore": 50
     },
     {
@@ -569,7 +575,7 @@
       "changePct": 1.67,
       "value": 0.0,
       "weight": 0.0,
-      "targetWeight": 0.0689,
+      "targetWeight": 0.0694,
       "buyScore": 48
     },
     {
@@ -581,8 +587,8 @@
       "changePct": 2.8,
       "value": 0.0,
       "weight": 0.0,
-      "targetWeight": 0.0732,
-      "buyScore": 51
+      "targetWeight": 0.0723,
+      "buyScore": 50
     }
   ],
   "auto": {
@@ -943,6 +949,12 @@
         "cash": 76436.0,
         "holdingsValue": 239831.0,
         "totalValue": 316266.0
+      },
+      {
+        "date": "2026-12-31",
+        "cash": 76436.0,
+        "holdingsValue": 239548.0,
+        "totalValue": 315984.0
       }
     ],
     "holdings": [
@@ -955,7 +967,7 @@
         "changePct": 1.32,
         "value": 31600.0,
         "weight": 0.1,
-        "targetWeight": 0.0703,
+        "targetWeight": 0.0708,
         "buyScore": 49
       },
       {
@@ -967,8 +979,8 @@
         "changePct": 1.72,
         "value": 27603.0,
         "weight": 0.0874,
-        "targetWeight": 0.0832,
-        "buyScore": 58
+        "targetWeight": 0.0824,
+        "buyScore": 57
       },
       {
         "ticker": "7203.T",
@@ -979,7 +991,7 @@
         "changePct": 2.05,
         "value": 25389.0,
         "weight": 0.0803,
-        "targetWeight": 0.0818,
+        "targetWeight": 0.0824,
         "buyScore": 57
       },
       {
@@ -991,8 +1003,8 @@
         "changePct": 1.93,
         "value": 25064.0,
         "weight": 0.0793,
-        "targetWeight": 0.0861,
-        "buyScore": 60
+        "targetWeight": 0.0853,
+        "buyScore": 59
       },
       {
         "ticker": "8316.T",
@@ -1003,7 +1015,7 @@
         "changePct": 0.02,
         "value": 23992.0,
         "weight": 0.0759,
-        "targetWeight": 0.0789,
+        "targetWeight": 0.0795,
         "buyScore": 55
       },
       {
@@ -1015,8 +1027,8 @@
         "changePct": 0.58,
         "value": 23233.0,
         "weight": 0.0735,
-        "targetWeight": 0.0732,
-        "buyScore": 51
+        "targetWeight": 0.0723,
+        "buyScore": 50
       },
       {
         "ticker": "4063.T",
@@ -1027,7 +1039,7 @@
         "changePct": -0.04,
         "value": 22360.0,
         "weight": 0.0708,
-        "targetWeight": 0.0717,
+        "targetWeight": 0.0723,
         "buyScore": 50
       },
       {
@@ -1039,8 +1051,8 @@
         "changePct": 1.4,
         "value": 20830.0,
         "weight": 0.0659,
-        "targetWeight": 0.0717,
-        "buyScore": 50
+        "targetWeight": 0.0708,
+        "buyScore": 49
       },
       {
         "ticker": "9432.T",
@@ -1051,8 +1063,8 @@
         "changePct": 2.8,
         "value": 20062.0,
         "weight": 0.0635,
-        "targetWeight": 0.0732,
-        "buyScore": 51
+        "targetWeight": 0.0723,
+        "buyScore": 50
       },
       {
         "ticker": "7974.T",
@@ -1063,7 +1075,7 @@
         "changePct": 1.67,
         "value": 19414.0,
         "weight": 0.0614,
-        "targetWeight": 0.0689,
+        "targetWeight": 0.0694,
         "buyScore": 48
       },
       {
@@ -1075,7 +1087,7 @@
         "changePct": 0.54,
         "value": 0.0,
         "weight": 0.0,
-        "targetWeight": 0.076,
+        "targetWeight": 0.0766,
         "buyScore": 53
       },
       {
@@ -1087,7 +1099,7 @@
         "changePct": 1.75,
         "value": 0.0,
         "weight": 0.0,
-        "targetWeight": 0.0832,
+        "targetWeight": 0.0838,
         "buyScore": 58
       },
       {
@@ -1099,7 +1111,7 @@
         "changePct": 0.0,
         "value": 0.0,
         "weight": 0.0,
-        "targetWeight": 0.0818,
+        "targetWeight": 0.0824,
         "buyScore": 57
       }
     ]
@@ -1346,6 +1358,10 @@
       },
       {
         "date": "2026-12-30",
+        "totalValue": 301058.0
+      },
+      {
+        "date": "2026-12-31",
         "totalValue": 301058.0
       }
     ]
